@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::selection {
+  background: #d9a44133;
+}
+
+* {
+  font-variant-numeric: tabular-nums;
+}
